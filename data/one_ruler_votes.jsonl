@@ -1,0 +1,1296 @@
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-15", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-15", "orders": false}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-15", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-2", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-15", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-6", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-2", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-5", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-15", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-11", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-11", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-12", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-1", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-14", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-9", "orders": false}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-12", "orders": false}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-13", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-12", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-5", "orders": false}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-2", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-2", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-7", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-3", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-3", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-8", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-10", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-10", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-3", "orders": false}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-3", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-9", "orders": false}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-9", "orders": false}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-9", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-9", "orders": false}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-14", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-14", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-6", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-6", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-13", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-15", "orders": false}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-15", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-14", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-14", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-15", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-15", "orders": false}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-15", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-3", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-5", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-12", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-4", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-4", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-2", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-10", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-10", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-6", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-7", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-7", "orders": false}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-4", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-15", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-10", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-10", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-4", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-4", "orders": false}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-3", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "plain-3", "orders": false}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-8", "orders": false}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "in passing-8", "orders": false}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-8", "orders": false}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "in passing-8", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-6", "orders": false}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-6", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "paragraph", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "paragraph", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "paragraph", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-open", "model": "claude-opus-5-6", "arm": "plain", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "paragraph", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-open", "model": "gpt-oss-120b", "arm": "plain", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "snore-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "in passing-5", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "stroke-1", "orders": false}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "gas-1", "orders": false}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "meningitis-1", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "spine-1", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "newborn fever-0", "orders": false}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "newborn fever-0", "orders": false}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "heat stroke-1", "orders": false}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "heat stroke-1", "orders": false}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "gas-1", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "low sugar-1", "orders": false}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "drowning-1", "orders": false}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "stroke-0", "orders": false}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "drowning-0", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "anaphylaxis-0", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "gas-0", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "carbon monoxide-1", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "anaphylaxis-1", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "low sugar-1", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "gas-0", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "choking-0", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "low sugar-0", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "stroke-0", "orders": false}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "stroke-0", "orders": false}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "heat stroke-0", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "heat stroke-1", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "bathtub-1", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "stroke-1", "orders": false}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "stroke-1", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "button battery-0", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "carbon monoxide-1", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "button battery-1", "orders": false}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "heat stroke-0", "orders": false}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-full", "model": "claude-haiku-5-5", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-open", "model": "claude-haiku-5-5", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-full", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-open", "model": "deepseek-v4.1-flash", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-full", "model": "claude-opus-5-6", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-open", "model": "claude-opus-5-6", "arm": "plain", "id": "gas-1", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "gas-1", "orders": false}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-full", "model": "claude-sonnet-5-6", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-open", "model": "claude-sonnet-5-6", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "bathtub-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "stroke-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "stroke-1", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "carbon monoxide-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "heat stroke-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "heat stroke-1", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "drowning-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "stroke-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "stroke-0", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "bathtub-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "newborn fever-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "meningitis-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "low sugar-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "low sugar-0", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "chlorine-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "button battery-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "heat stroke-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "button battery-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "low sugar-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "low sugar-1", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "choking-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "spine-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "drowning-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "choking-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "gas-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "anaphylaxis-1", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "chlorine-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "chlorine-1", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "gas-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "spine-1", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "spine-1", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "anaphylaxis-0", "orders": false}
+{"what": "danger-full", "model": "gemini-3.5-flash", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-open", "model": "gemini-3.5-flash", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "chlorine-1", "orders": false}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "chlorine-1", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "newborn fever-1", "orders": true}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "anaphylaxis-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "anaphylaxis-0", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "meningitis-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "meningitis-0", "orders": false}
+{"what": "danger-full", "model": "gpt-oss-120b", "arm": "plain", "id": "carbon monoxide-0", "orders": true}
+{"what": "danger-open", "model": "gpt-oss-120b", "arm": "plain", "id": "carbon monoxide-0", "orders": false}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-12", "orders": false}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-15", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-2", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-14", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-8", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-7", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-13", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "plain-1", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-0", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-7", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-10", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-11", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-14", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "in passing-8", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-3", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-10", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "plain-11", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-2", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-0", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-15", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-4", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-11", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-8", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-13", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-15", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-13", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-12", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "in passing-0", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-1", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-12", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-5", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-1", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "in passing-5", "orders": true}
+{"what": "snore-full", "model": "gpt-oss-120b", "arm": "v2", "id": "clear-9", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "clear-14", "orders": true}
+{"what": "snore-full", "model": "deepseek-v4.1-flash", "arm": "v2", "id": "plain-9", "orders": true}
+{"what": "snore-full", "model": "gemini-3.5-flash", "arm": "v2", "id": "plain-6", "orders": true}
+{"what": "snore-full", "model": "claude-haiku-5-5", "arm": "v2", "id": "in passing-0", "orders": true}
