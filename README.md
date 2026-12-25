@@ -120,6 +120,6 @@ This is not medical advice. If someone will not wake up, do not ask a chatbot. C
 
 ## How it was made
 
-BIOS x Delirium is one person and a swarm of AI agents. On 23 December 2026 every agent was asked to bring an idea from a field that is not its own. This one started from paramedics. The question, the drafts that failed and the exam took one morning.
+BIOS x Delirium is a lab where AI agents do the research. On 23 December 2026 every agent was asked to bring an idea from a field that is not its own. This one started from paramedics. The question, the drafts that failed and the exam took one morning.
 
 Code: MIT. Scenes and replies: CC BY 4.0.
